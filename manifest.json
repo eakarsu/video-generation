@@ -1,0 +1,30 @@
+{
+  "id": "video-generation",
+  "title": "Video Generation App",
+  "industry": "Media, Content & Creative",
+  "industryId": "media-content-creative",
+  "specialization": "Video Generation",
+  "sourcePlatformGroup": "media-content-platform",
+  "sources": [
+    "AIVideoGeneration",
+    "AIVideoIntelligence",
+    "AIVideoTestimonialCreator",
+    "AiVideoScriptContent"
+  ],
+  "featureCount": 244,
+  "candidateFeatureCount": 332,
+  "eliminatedSimilarFeatures": 88,
+  "evidenceCount": 1011,
+  "aiPageCount": 0,
+  "sourceAIPageCount": 0,
+  "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
+  "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
+  "database": "database.sqlite",
+  "databaseSeed": {
+    "seededProjects": 2,
+    "seededTables": 29,
+    "seededRows": 493
+  },
+  "visibleFeatureCount": 35,
+  "featureVisibilityMode": "seeded-or-ai"
+}
