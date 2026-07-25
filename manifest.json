@@ -11,12 +11,12 @@
     "AIVideoTestimonialCreator",
     "AiVideoScriptContent"
   ],
-  "featureCount": 224,
+  "featureCount": 226,
   "candidateFeatureCount": 322,
-  "eliminatedSimilarFeatures": 98,
-  "evidenceCount": 1001,
-  "aiPageCount": 2,
-  "sourceAIPageCount": 2,
+  "eliminatedSimilarFeatures": 96,
+  "evidenceCount": 971,
+  "aiPageCount": 3,
+  "sourceAIPageCount": 3,
   "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
   "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
   "database": "database.sqlite",
@@ -25,6 +25,6 @@
     "seededTables": 29,
     "seededRows": 493
   },
-  "visibleFeatureCount": 36,
+  "visibleFeatureCount": 37,
   "featureVisibilityMode": "seeded-or-ai"
 }

@@ -237,33 +237,21 @@
       "api"
     ],
     "routes": [
-      "/:id/analyze",
-      "/ai/analyze",
-      "/analyze",
-      "/betting/analyze",
-      "/esports/analyze",
-      "/referee/analyze",
-      "/strategy/analyze"
+      "/analyze"
     ],
     "sourceProjects": [
       "AIMemoryBookCreator",
       "AIPharmaTrialDesigner",
-      "AIPlagiarismAIContentDetector",
-      "AISportsAnalytics",
       "AITheaterPerformingArtsManager",
-      "AIVenueManager",
       "AIVideoGeneration",
       "AIVideoIntelligence",
       "AIVideoTestimonialCreator",
-      "AiContentStudio",
       "AiSplitVideos",
       "AiVideoScriptContent"
     ],
     "consolidatedFromApps": [
       "media-content-creative/comic-book-generator",
-      "media-content-creative/content-studio",
       "media-content-creative/esports-performance-analyzer",
-      "media-content-creative/event-planner",
       "media-content-creative/social-media-manager",
       "media-content-creative/video-generation",
       "media-content-creative/voice-forge"
@@ -275,27 +263,6 @@
         "path": "backend/routes/heritageGapFinder.js:3",
         "route": "/analyze",
         "originApp": "media-content-creative/comic-book-generator"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIPlagiarismAIContentDetector",
-        "path": "server/routes/aiDetection.js:56",
-        "route": "/:id/analyze",
-        "originApp": "media-content-creative/content-studio"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIPlagiarismAIContentDetector",
-        "path": "server/routes/writingAnalysis.js:56",
-        "route": "/:id/analyze",
-        "originApp": "media-content-creative/content-studio"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AiContentStudio",
-        "path": "backend/src/routes/brand-voice.js:53",
-        "route": "/analyze",
-        "originApp": "media-content-creative/content-studio"
       },
       {
         "kind": "api",
@@ -555,146 +522,6 @@
         "path": "backend/src/routes/viralMomentDetection.js:46",
         "route": "/analyze",
         "originApp": "media-content-creative/voice-forge"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AISportsAnalytics",
-        "path": "server/routes/ai.js:232",
-        "route": "/betting/analyze",
-        "originApp": "media-content-creative/event-planner"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AISportsAnalytics",
-        "path": "server/routes/ai.js:377",
-        "route": "/strategy/analyze",
-        "originApp": "media-content-creative/event-planner"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AISportsAnalytics",
-        "path": "server/routes/ai.js:423",
-        "route": "/esports/analyze",
-        "originApp": "media-content-creative/event-planner"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AISportsAnalytics",
-        "path": "server/routes/ai.js:483",
-        "route": "/referee/analyze",
-        "originApp": "media-content-creative/event-planner"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AISportsAnalytics",
-        "path": "server/routes/crossSportValuation.js:46",
-        "route": "/analyze",
-        "originApp": "media-content-creative/event-planner"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AISportsAnalytics",
-        "path": "server/routes/injuryDecayPrediction.js:46",
-        "route": "/analyze",
-        "originApp": "media-content-creative/event-planner"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AISportsAnalytics",
-        "path": "server/routes/liveBettingOptimization.js:46",
-        "route": "/analyze",
-        "originApp": "media-content-creative/event-planner"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AISportsAnalytics",
-        "path": "server/routes/newsSentimentLineMovement.js:46",
-        "route": "/analyze",
-        "originApp": "media-content-creative/event-planner"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AISportsAnalytics",
-        "path": "server/routes/refereeDecisionPrediction.js:46",
-        "route": "/analyze",
-        "originApp": "media-content-creative/event-planner"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AISportsAnalytics",
-        "path": "server/routes/socialLeaderboards.js:46",
-        "route": "/analyze",
-        "originApp": "media-content-creative/event-planner"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVenueManager",
-        "path": "server/routes/artistAudienceMatcher.js:46",
-        "route": "/analyze",
-        "originApp": "media-content-creative/event-planner"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVenueManager",
-        "path": "server/routes/dynamicPricingOptimizer.js:46",
-        "route": "/analyze",
-        "originApp": "media-content-creative/event-planner"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVenueManager",
-        "path": "server/routes/marketingCampaignRecommender.js:46",
-        "route": "/analyze",
-        "originApp": "media-content-creative/event-planner"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVenueManager",
-        "path": "server/routes/patronCrm.js:46",
-        "route": "/analyze",
-        "originApp": "media-content-creative/event-planner"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVenueManager",
-        "path": "server/routes/performerBookings.js:58",
-        "route": "/ai/analyze",
-        "originApp": "media-content-creative/event-planner"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVenueManager",
-        "path": "server/routes/revenuePrediction.js:46",
-        "route": "/analyze",
-        "originApp": "media-content-creative/event-planner"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVenueManager",
-        "path": "server/routes/schedulingOptimizer.js:46",
-        "route": "/analyze",
-        "originApp": "media-content-creative/event-planner"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVenueManager",
-        "path": "server/routes/settlements.js:59",
-        "route": "/ai/analyze",
-        "originApp": "media-content-creative/event-planner"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVenueManager",
-        "path": "server/routes/techRiders.js:58",
-        "route": "/ai/analyze",
-        "originApp": "media-content-creative/event-planner"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVenueManager",
-        "path": "server/routes/venues.js:56",
-        "route": "/ai/analyze",
-        "originApp": "media-content-creative/event-planner"
       }
     ]
   },
@@ -3762,7 +3589,6 @@
     "name": "Competitors",
     "canonicalKey": "competitor",
     "aliases": [
-      "Competitor",
       "Competitors Page"
     ],
     "kinds": [
@@ -3773,20 +3599,14 @@
     "routes": [
       "/Competitors",
       "/CompetitorsPage",
-      "/ai/competitor",
-      "/competitors",
-      "competitors"
+      "/competitors"
     ],
     "sourceProjects": [
       "AIInfluencerManagementPlatform",
-      "AILocalizationTranslationAgency",
-      "AISocialMediaManager",
       "AiVideoScriptContent"
     ],
     "consolidatedFromApps": [
       "media-content-creative/esports-performance-analyzer",
-      "media-content-creative/logo-brand-kit-generator",
-      "media-content-creative/social-media-manager",
       "media-content-creative/video-generation"
     ],
     "evidence": [
@@ -3810,41 +3630,6 @@
         "path": "frontend/src/pages/Competitors.jsx",
         "route": "/Competitors",
         "originApp": "media-content-creative/esports-performance-analyzer"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AILocalizationTranslationAgency",
-        "path": "client/src/App.js:85",
-        "route": "/ai/competitor",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AILocalizationTranslationAgency",
-        "path": "client/src/components/Layout.js:47",
-        "route": "/ai/competitor",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AILocalizationTranslationAgency",
-        "path": "client/src/pages/Dashboard.js:34",
-        "route": "/ai/competitor",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AISocialMediaManager",
-        "path": "frontend/src/App.jsx:69",
-        "route": "competitors",
-        "originApp": "media-content-creative/social-media-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AISocialMediaManager",
-        "path": "frontend/src/pages/Competitors.jsx",
-        "route": "/Competitors",
-        "originApp": "media-content-creative/social-media-manager"
       },
       {
         "kind": "model",
@@ -7659,34 +7444,16 @@
       "page"
     ],
     "routes": [
-      "/Hashtags",
       "/HashtagsPage",
-      "/hashtags",
-      "hashtags"
+      "/hashtags"
     ],
     "sourceProjects": [
-      "AISocialMediaManager",
       "AiVideoScriptContent"
     ],
     "consolidatedFromApps": [
-      "media-content-creative/social-media-manager",
       "media-content-creative/video-generation"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AISocialMediaManager",
-        "path": "frontend/src/App.jsx:66",
-        "route": "hashtags",
-        "originApp": "media-content-creative/social-media-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AISocialMediaManager",
-        "path": "frontend/src/pages/Hashtags.jsx",
-        "route": "/Hashtags",
-        "originApp": "media-content-creative/social-media-manager"
-      },
       {
         "kind": "model",
         "sourceProject": "AiVideoScriptContent",
@@ -10500,12 +10267,10 @@
     ],
     "routes": [
       "/SEOPage",
-      "/ai/seo",
       "/seo",
       "seo"
     ],
     "sourceProjects": [
-      "AILocalizationTranslationAgency",
       "AIPodcastProducer",
       "AiContentStudio",
       "AiVideoScriptContent"
@@ -10513,7 +10278,6 @@
     "consolidatedFromApps": [
       "media-content-creative/comic-book-generator",
       "media-content-creative/content-studio",
-      "media-content-creative/logo-brand-kit-generator",
       "media-content-creative/video-generation"
     ],
     "evidence": [
@@ -10551,27 +10315,6 @@
         "path": "frontend/src/components/Layout.jsx:32",
         "route": "/seo",
         "originApp": "media-content-creative/content-studio"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AILocalizationTranslationAgency",
-        "path": "client/src/App.js:75",
-        "route": "/ai/seo",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AILocalizationTranslationAgency",
-        "path": "client/src/components/Layout.js:46",
-        "route": "/ai/seo",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AILocalizationTranslationAgency",
-        "path": "client/src/pages/Dashboard.js:24",
-        "route": "/ai/seo",
-        "originApp": "media-content-creative/logo-brand-kit-generator"
       },
       {
         "kind": "model",
@@ -10972,16 +10715,15 @@
   {
     "name": "Style Recommend",
     "canonicalKey": "recommend style",
-    "aliases": [
-      "Style Recommend Page"
-    ],
+    "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
-      "/StyleRecommendPage",
-      "/style-recommend"
+      "/style-recommend",
+      "/style-recommend?tool=style-recommend"
     ],
     "sourceProjects": [
       "AIVideoGeneration"
@@ -10990,6 +10732,13 @@
       "media-content-creative/video-generation"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIVideoGeneration",
+        "path": "frontend/src/pages/StyleRecommendPage.js:46",
+        "route": "/style-recommend?tool=style-recommend",
+        "originApp": "media-content-creative/video-generation"
+      },
       {
         "kind": "api",
         "sourceProject": "AIVideoGeneration",
@@ -11010,7 +10759,26 @@
         "path": "frontend/src/App.js:66",
         "route": "/style-recommend",
         "originApp": "media-content-creative/video-generation"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Style Recommend Page",
+    "canonicalKey": "recommend style",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/StyleRecommendPage"
+    ],
+    "sourceProjects": [
+      "AIVideoGeneration"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/video-generation"
+    ],
+    "evidence": [
       {
         "kind": "page",
         "sourceProject": "AIVideoGeneration",
@@ -11917,9 +11685,12 @@
     "canonicalKey": "predictor viral",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/viral-predictions"
+    ],
     "sourceProjects": [
       "AiVideoScriptContent"
     ],
@@ -11927,6 +11698,13 @@
       "media-content-creative/video-generation"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AiVideoScriptContent",
+        "path": "frontend/src/services/api.ts:232",
+        "route": "/ai/viral-predictions",
+        "originApp": "media-content-creative/video-generation"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AiVideoScriptContent",
@@ -11939,16 +11717,15 @@
   {
     "name": "Viral Score",
     "canonicalKey": "score viral",
-    "aliases": [
-      "Viral Score Page"
-    ],
+    "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
-      "/ViralScorePage",
-      "/viral-score"
+      "/viral-score",
+      "/viral-score?tool=viral-score"
     ],
     "sourceProjects": [
       "AIVideoGeneration"
@@ -11957,6 +11734,13 @@
       "media-content-creative/video-generation"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIVideoGeneration",
+        "path": "frontend/src/pages/ViralScorePage.js:48",
+        "route": "/viral-score?tool=viral-score",
+        "originApp": "media-content-creative/video-generation"
+      },
       {
         "kind": "api",
         "sourceProject": "AIVideoGeneration",
@@ -11977,7 +11761,26 @@
         "path": "frontend/src/App.js:67",
         "route": "/viral-score",
         "originApp": "media-content-creative/video-generation"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Viral Score Page",
+    "canonicalKey": "score viral",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/ViralScorePage"
+    ],
+    "sourceProjects": [
+      "AIVideoGeneration"
+    ],
+    "consolidatedFromApps": [
+      "media-content-creative/video-generation"
+    ],
+    "evidence": [
       {
         "kind": "page",
         "sourceProject": "AIVideoGeneration",
