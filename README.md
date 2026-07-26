@@ -3,7 +3,7 @@
 Industry: **Media, Content & Creative**  
 Specialization: **Video Generation**
 
-This standalone application consolidates source-backed capabilities into 226 optimized features, including 37 visible data-backed or AI-enabled views. Its public demo SQLite database contains 493 sanitized source rows across 29 imported tables and 120 operational workflow records.
+This standalone application consolidates source-backed capabilities into 226 optimized features, including all 226 source-backed feature views. Its public demo SQLite database contains 493 sanitized source rows across 29 imported tables and 120 operational workflow records.
 
 ## Run locally
 
